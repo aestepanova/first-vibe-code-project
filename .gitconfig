@@ -1,0 +1,27 @@
+[user]
+	name = Anna Step
+	email = anchousannstep@gmail.com
+
+[core]
+	editor = code --wait
+	autocrlf = input
+	ignorecase = false
+
+[push]
+	default = simple
+	autoSetupRemote = true
+
+[pull]
+	rebase = false
+
+[init]
+	defaultBranch = main
+
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	ci = commit
+	unstage = reset HEAD --
+	last = log -1 HEAD
+	visual = !gitk
